@@ -1,0 +1,30 @@
+name: mobiarmour_feature_demo
+description: >-
+  Flutter feature demo: FCM push notifications in foreground, background and
+  terminated states, a Lottie animation, and Flutter-native communication
+  through a hand-written MethodChannel and a Pigeon-generated bridge.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.15.2
+  firebase_messaging: ^16.7.1
+  lottie: ^3.8.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  pigeon: ^30.0.4
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lottie/
